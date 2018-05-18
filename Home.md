@@ -1,6 +1,6 @@
 # Indice 
 Este proyecto se realiza en la empresa acme ubicada en sillicon valley número 101.
-1. Introducción
+1. [Introducción](https://github.com/JPablo11/Demo_proyecto/wiki/Introducción)
     1. Descripción de la empresa.
     2. Descripción del programa.
     3. Descripción de la empresa.
