@@ -7,3 +7,6 @@ Este proyecto se realiza en la empresa acme ubicada en sillicon valley número 1
 2. Diseño del proyecto
     1. Diseño de la base de datos.
     2. Diseño de interfaces para la aplicación de escritorio.
+3. [Proyecto Web]()
+4. [Proyecto Java]()
+5. [Base de Datos]()
